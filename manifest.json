@@ -1,12 +1,12 @@
 {
-    "version": "0.33.0",
-    "package": "https://github.com/barbatjuan/agency-mcp-bridge-releases/releases/download/v0.33.0/agency-mcp-bridge-0.33.0.zip",
-    "sha256": "19f8fe7f823b453807e0cce6d75b8ee05eb07ea88997f4e69103305191a504bf",
+    "version": "0.33.1",
+    "package": "https://github.com/barbatjuan/agency-mcp-bridge-releases/releases/download/v0.33.1/agency-mcp-bridge-0.33.1.zip",
+    "sha256": "a77649aae1aaab21ccb643f4c1edee5849ab15a870e98bebcebc14859282e74a",
     "requires": "7.0",
     "requires_php": "8.1",
     "tested": "7.1",
     "url": "https://raw.githubusercontent.com/barbatjuan/agency-mcp-bridge-releases/main/manifest.json",
     "released": "2026-12-29",
-    "expires": "2027-03-29T08:10:14Z",
-    "signature": "WGhtDVWfgIgj5/S9v4i1S5A/ZKNUPu8iOHuvlMOhHSfcZ3BnU8QtaE19HkdDlH09nihVvCv2kzs7RmHR6ZU/uszjMdx1mA+gAJtv2/Al4Y73QHp/MxJfCyOl8m8nBqSZ+oCJmXHrTctZ/Rn/YTuDaU7uFTSF1XwjJ+5xl7U9P6ePn7ZPnk+vY9ul95rtPD9X9vgKFEZk/IDeeORKLKecLMSS83xgkrHDdMiyk/y5Vude4pO0t1Vke9gwomMUzkxFOw9Fh48lGCYTlEJZLy4XQ+WgcpbKy8ATiUpZJGYoEpjsBhTHjP21jptXxXPL9NdhLR16HgFmHYxbLScd37Y/ksJa2agi5g1b7tM0thz0W7AbmmKX63sRsAsyf3y88jvs/foBwwfSqoWEA7oEye916Dfmhgl2HBfMIze2VRHz4wI+171fh6iZPjozF1lrJwjQYbw43kJ7pVaclQ3fTENun7hRYXv76+8196CLoqAGw7I2T4NUlq31g/3PMI8kEpUBwj377BhBrnNk/sdY6FTBimqmDdGvUlx53/1ZX+u1cl6noOLhEY0wVg9HrdJ75VN7HrAebXm2AtHiRZkjIgtHUEPrH1lCOLUjlCCkfzL4l2/R9snlJipE58XNBSu34u5dkieq5ngkeJ64y+GMOehJ9rcNKpr2vSLpxuHeI3uvEhA="
+    "expires": "2027-03-29T09:00:41Z",
+    "signature": "Poc9eJq6ZOWtdQQshHcP2yq/W5m9C/bXC5WE3VKweDBP32cXJVdYJ2arY1MtVIrF7S3elxKhLwBnlOTW8xHy6wBzenkzh9y1T2K1jDI9wYtA1IJBgYRLZzaNY/m6RHf0CJh8OeGmWzCzvhcez/5SoxT+pKscrdw1uhb9kN1s+wsA7K4XUp+IU54zdjpCrj/HlEMVsSNneoBnT+s5QV9aZRvaSzGnHu4dnAllsbnONLdUOLV61+WnCaaW4fgX4E+dFE+k66u2Jis5x2uUCNIMaU3JJJXze8nMTtUc8RvRRnkRBScNdUY+RJqLfAB8wvDYTV6Nq9u58XQg76f5Zm/aTzfQeuPKsFyc67CNyRHj/b9ImYqD5VCS98deZIyzlExeLHQhBS6u6avCWPdZgvftyF6s84cCdsqnZoYhyOrr/92uGKVx8pwB2hWxEBKGE94mpcbCoGA8+3U056CO12ORB+eIlbdY4YshrO2QRBC+W55tON2RS0ZdOqMSDB14YHjZ4gUTilrXOLMqJPRI07x581uen23KVfo8fkN9vI0lpSPwS9TZUQvZxoExUfGIFbhfbMHZPMa+bvs8SUYUmK7d/7aJB2sbdRFammW7U2Ll7q+uu6/Yhdssb1LHWmEklCRHOP+OLitY4Yh6DXM3wCFXW6r/AF+89IOInEudKtO3cqM="
 }
